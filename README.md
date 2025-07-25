@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @DzakySetya
 - 👀 I’m interested in "Cyber Security"
 - 🌱 I’m currently learning "Kali Linux"
-- 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ... dzaky2045@gmail.com 
 
 <!---
